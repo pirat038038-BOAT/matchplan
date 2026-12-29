@@ -1,0 +1,121 @@
+.mp-settings {
+  margin-top: 20px;
+}
+.mp-settings p,
+.mp-restore p {
+  font-size: 13px;
+  margin-top: 5px;
+  line-height: 1.7;
+}
+.mp-settings dl {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  border-top: 1px solid var(--b);
+  padding-top: 16px;
+  margin: 16px 0 0;
+}
+.mp-settings dt {
+  font-size: 13px;
+  color: var(--m);
+}
+.mp-settings dd,
+.mp-funds strong {
+  display: block;
+  margin: 5px 0 0;
+  font-size: 22px;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+.mp-panes {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(260px, 1fr);
+  align-items: start;
+  gap: 18px;
+}
+.mp-item {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 14px;
+  border-bottom: 1px solid var(--b);
+  padding: 19px 0;
+}
+.mp-item p {
+  margin-top: 3px;
+}
+.mp-item:last-child {
+  border-bottom: none;
+  padding-bottom: 3px;
+}
+.mp-item > span {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: #edf5f9;
+  color: #3d647f;
+}
+.mp-item button {
+  min-width: 136px;
+}
+.mp-funds button,
+.mp-funds strong,
+.mp-funds form {
+  margin-top: 12px;
+}
+.mp-restore {
+  margin-top: 15px;
+  overflow-wrap: anywhere;
+}
+.mp-restore .scroll {
+  margin-top: 15px;
+}
+.mp-restore td:not(:first-child),
+.mp-restore th:not(:first-child) {
+  text-align: right;
+}
+.mp-restore label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+.mp-restore input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--g);
+  flex: none;
+}
+.mp-restore form .row {
+  justify-content: flex-end;
+}
+@media (max-width: 760px) {
+  .mp-panes {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+  .mp-settings dl {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .mp-settings dd {
+    font-size: 19px;
+  }
+}
+@media (max-width: 540px) {
+  .mp-item {
+    grid-template-columns: auto 1fr;
+    gap: 8px 12px;
+    align-items: start;
+  }
+  .mp-item button {
+    grid-column: 2;
+    justify-self: start;
+  }
+  .mp-restore th,
+  .mp-restore td {
+    padding: 10px 6px;
+    font-size: 12px;
+  }
+}

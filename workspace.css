@@ -1,0 +1,481 @@
+body {
+  --side: 226px;
+  --m: #64758b;
+  --g: #007c6c;
+  --b: #e1e7ed;
+  background: #f4f7fa;
+  color: #17263e;
+  font-variant-numeric: tabular-nums;
+}
+button,
+input,
+select,
+textarea {
+  line-height: 1.5;
+}
+button,
+a,
+input,
+select,
+textarea {
+  transition:
+    background 0.15s,
+    color 0.15s,
+    border-color 0.15s;
+}
+button:not(.primary):hover {
+  border-color: #b9c9d6;
+}
+button:focus-visible,
+input:focus-visible,
+.date:focus-within,
+select:focus-visible,
+a:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #53b9c68a;
+  outline-offset: 1px;
+}
+.primary {
+  background: #008876;
+  box-shadow:
+    inset 0 1px 0 #ffffff18,
+    0 1px 3px #15394d1c;
+}
+.primary:hover {
+  background: #007869;
+}
+#nav {
+  background: #112137;
+  color: #c3d0e0;
+  padding: 0 14px 16px;
+  z-index: 15;
+}
+.logo {
+  padding: 24px 12px 24px;
+  gap: 9px;
+  font-size: 24px;
+}
+.logo .menu {
+  margin-left: auto;
+  color: #c6d1e2;
+}
+#nav > small {
+  font-size: 11.5px;
+  font-weight: 500;
+  color: #8ea3ba;
+  margin: 17px 13px 10px;
+}
+#nav a {
+  padding: 11px 13px;
+  gap: 12px;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+#nav a .i {
+  width: 19px;
+  height: 19px;
+  stroke-width: 1.8;
+}
+#nav a.active {
+  background: #087e72;
+  color: white;
+  box-shadow: 0 2px 4px #07152930;
+}
+#nav a em {
+  background: #ffffff12;
+  font-size: 11px;
+  color: #e7effa;
+}
+#nav .bottom {
+  padding-top: 25px;
+}
+#nav .user {
+  font-weight: 500;
+  color: #eef5ff;
+  margin-top: 10px;
+  padding: 18px 6px 2px;
+  gap: 10px;
+}
+#nav .user small {
+  margin: 3px 0 0;
+  font-size: 11.5px;
+}
+.avatar {
+  padding: 9px;
+  background: #294053;
+  color: #7ee7d1;
+}
+#head {
+  padding: 0 clamp(16px, 2.2vw, 38px);
+  height: 64px;
+  position: sticky;
+  top: 0;
+  z-index: 8;
+}
+.crumbs span .i {
+  width: 14px;
+  margin-left: 6px;
+  color: #94a4b8;
+}
+.crumbs .plain {
+  margin-left: -4px;
+  margin-right: 4px;
+}
+.crumbs b {
+  font-weight: 550;
+}
+.tools {
+  gap: 18px;
+}
+.finder {
+  gap: 10px;
+  padding: 6px 9px;
+  background: #f7f9fb;
+  color: #72849b;
+  font-size: 12px;
+  font-weight: 400;
+  border-color: #e4eaf1;
+}
+.finder kbd {
+  font: 11px Arial;
+  border: 1px solid #dce3eb;
+  border-radius: 4px;
+  color: #61748b;
+  background: white;
+  padding: 2px 5px;
+  margin-left: 12px;
+}
+.mode {
+  font-size: 12px;
+  padding: 5px 10px;
+  border-radius: 30px;
+  border: none;
+  gap: 6px;
+}
+.clock {
+  font-size: 12px;
+  gap: 6px;
+}
+.clock b {
+  font-size: 14px;
+}
+.bell {
+  position: relative;
+  color: #41536c;
+}
+.bell .i {
+  width: 20px;
+  height: 20px;
+}
+.bell i {
+  position: absolute;
+  right: 3px;
+  top: 4px;
+  background: #fa535b;
+  border: 1.5px solid white;
+  border-radius: 50%;
+  width: 9px;
+  height: 9px;
+}
+#app {
+  padding: 24px clamp(16px, 2.2vw, 38px) 50px;
+  max-width: 1800px;
+}
+.heading {
+  margin-bottom: 19px;
+}
+.heading h1 {
+  font-size: 27px;
+  font-weight: 700;
+}
+.page-actions {
+  gap: 12px;
+}
+.page-actions .primary {
+  padding: 9px 16px;
+}
+.datebar {
+  gap: 2px;
+  border: 1px solid #dfe5ed;
+  border-radius: 9px;
+  background: white;
+  padding: 4px;
+  flex-wrap: nowrap;
+}
+.datebar button:hover {
+  background: #f1f5f8;
+}
+.datebar label {
+  padding: 0 8px;
+  color: #263955;
+  cursor: pointer;
+  font-weight: 550;
+  gap: 8px;
+}
+.datebar label .i:last-of-type {
+  width: 14px;
+}
+.box,
+.card {
+  box-shadow: 0 2px 5px #19345004;
+  border-radius: 13px;
+}
+.green {
+  color: #007961;
+  background: #dff7ee;
+}
+.blue {
+  color: #345ac1;
+  background: #eaf0ff;
+}
+.gold {
+  color: #935f04;
+  background: #fff3d8;
+}
+.red {
+  color: #c83146;
+  background: #ffe9ec;
+}
+dialog {
+  box-shadow: 0 18px 110px #0c253233;
+  max-height: 92dvh;
+}
+dialog h2 {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+dialog > .row.between:first-child {
+  flex-wrap: nowrap;
+}
+dialog .plain:hover,
+#head .plain:hover {
+  background: #f0f4f7;
+}
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+.quick {
+  margin: 14px 0;
+}
+.quick input {
+  flex: 1;
+  padding: 12px;
+}
+.shortcuts {
+  margin: 0 0 16px;
+}
+.result-item {
+  width: 100%;
+  text-align: left;
+  border: none;
+  border-radius: 0;
+  border-bottom: 1px solid var(--b);
+  padding: 12px 4px;
+  justify-content: start;
+  gap: 10px;
+  white-space: normal;
+}
+.result-item > span:first-of-type {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+.result-item > small,
+.result-item small {
+  display: block;
+  font-weight: 400;
+}
+.result-item > .i {
+  color: var(--m);
+}
+.result-item:last-child {
+  border-bottom: none;
+}
+#toast {
+  box-shadow: 0 4px 24px #0e25422c;
+  text-align: center;
+  min-width: min(280px, 90vw);
+}
+@media (min-width: 961px) {
+  .collapsed {
+    --side: 72px;
+  }
+  .collapsed #nav {
+    padding-inline: 11px;
+  }
+  .collapsed #nav a span,
+  .collapsed #nav a em,
+  .collapsed .logo div,
+  .collapsed .user div,
+  .collapsed #nav > small {
+    display: none;
+  }
+  .collapsed #nav > small + a {
+    margin-top: 20px;
+  }
+  .collapsed #nav a,
+  .collapsed .logo,
+  .collapsed .user {
+    justify-content: center;
+  }
+}
+@media (min-width: 961px) and (max-width: 1170px) {
+  body:not(.collapsed) {
+    --side: 197px;
+  }
+  #nav {
+    padding-inline: 9px;
+  }
+  #nav a {
+    font-size: 13px;
+    gap: 9px;
+  }
+  #nav .user {
+    gap: 8px;
+  }
+}
+@media (max-width: 1080px) {
+  .finder kbd,
+  .finder span {
+    display: none;
+  }
+  .finder {
+    border: none;
+    padding: 6px;
+    background: none;
+  }
+  .tools {
+    gap: 12px;
+  }
+}
+@media (max-width: 960px) {
+  #nav.show + #shade {
+    position: fixed;
+    inset: 0;
+    z-index: 12;
+  }
+  .hide-desktop-small {
+    display: none;
+  }
+}
+@media (max-width: 760px) {
+  #head {
+    height: 56px;
+    padding: 0 13px;
+  }
+  .heading {
+    margin-bottom: 14px;
+  }
+  .heading h1 {
+    font-size: 23px;
+  }
+  .tools {
+    gap: 6px;
+  }
+  .crumbs {
+    gap: 3px;
+  }
+  .crumbs span,
+  .clock span {
+    display: none;
+  }
+  #app {
+    padding: 16px 13px 40px;
+  }
+  .page-actions {
+    gap: 7px;
+  }
+  .page-actions .primary {
+    padding: 8px 11px;
+  }
+  .datebar {
+    padding: 3px;
+  }
+  .datebar label {
+    padding: 0 3px;
+    gap: 5px;
+  }
+  .datebar .plain {
+    padding: 4px;
+  }
+  .grid {
+    gap: 10px;
+  }
+}
+@media (max-width: 600px) {
+  .heading:has(.datebar) .page-actions {
+    width: 100%;
+  }
+  .heading .datebar {
+    margin-right: auto;
+  }
+  .clock .i,
+  .datebar label .i:last-of-type {
+    display: none;
+  }
+  .finder {
+    padding: 4px;
+  }
+  .mode {
+    font-size: 11px;
+    padding: 4px 7px;
+  }
+  .crumbs b {
+    font-size: 12px;
+  }
+  .bell {
+    padding: 3px;
+  }
+  .bell i {
+    right: 1px;
+    top: 1px;
+  }
+  .heading:has(.datebar) {
+    position: relative;
+  }
+  .heading:has(.datebar) .page-actions > .mini {
+    position: absolute;
+    right: 0;
+    top: 1px;
+  }
+  .datebar label {
+    font-size: 12px;
+  }
+  .page-actions .primary {
+    font-size: 12px;
+    gap: 4px;
+  }
+}
+@media (max-width: 385px) {
+  .clock {
+    display: none;
+  }
+  .datebar label > .i {
+    display: none;
+  }
+  .heading h1 {
+    font-size: 21px;
+  }
+  .datebar label {
+    padding: 0;
+  }
+  .datebar .plain {
+    padding: 3px;
+  }
+  .page-actions .primary {
+    padding-inline: 7px;
+  }
+}
+@media (max-height: 800px) {
+  #nav a {
+    padding-block: 8px;
+  }
+  #nav > small {
+    margin-block: 12px 7px;
+  }
+  .logo {
+    padding-block: 16px 11px;
+  }
+  #nav .bottom {
+    padding-top: 12px;
+  }
+}
